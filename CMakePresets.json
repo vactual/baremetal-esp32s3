@@ -1,0 +1,21 @@
+{
+	"version": 3,
+	"cmakeMinimumRequired": {
+		"major": 3, "minor": 23, "patch": 0 //cmake versi 3.23.0+
+	},
+
+	"configurePresets": [
+		{
+
+			"name": "default", // Nama preset -> cmake --preset <nama>
+			"binaryDir": "build", // setara dengan -B build
+			"generator": "Ninja", // setara dengan -G Ninja
+			"toolchainFile": "cmake/toolchain.cmake" // setara dengan -DCMAKE_TOOLCHAIN_FILE=...
+
+		}
+
+
+	]
+
+
+}
